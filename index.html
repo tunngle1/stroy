@@ -3,381 +3,240 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>СтройАутсорс — рабочие на стройку и для дома в Москве и МО</title>
-<meta name="description" content="Разнорабочие на объект в Москве и Московской области: разгрузка материалов, бригада на смену, уборка участка, разбор гаража. Согласуем состав, цену и время выхода.">
+<title>СтройАутсорс — разнорабочие на стройку в Москве и МО</title>
+<meta name="description" content="Разнорабочие на стройку, склад и производство в Москве и Московской области. Выход на следующий день, замена за 4–12 часов, разовые заказы и постоянные бригады.">
 <link rel="canonical" href="https://stroyautsors.ru/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="СтройАутсорс — рабочие на объект в Москве и МО">
-<meta property="og:description" content="Согласовали задачу — организовали выход разнорабочих. Стройка и частные подсобные работы.">
+<meta property="og:title" content="СтройАутсорс — разнорабочие на стройку">
+<meta property="og:description" content="Организуем выход рабочих на объект: разгрузка, подсобные работы, уборка, усиление бригады.">
 <meta property="og:url" content="https://stroyautsors.ru/">
 <link rel="icon" type="image/svg+xml" href="assets/img/logo-mark.svg">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
-
-<header class="site-header">
-  <div class="container header-inner">
+<body class="home-v10">
+<header class="site-header home-head">
+  <div class="container header-inner home-head__inner">
     <a class="logo" href="./" aria-label="СтройАутсорс — на главную">
       <svg viewBox="0 0 216 249" width="30" height="35" aria-hidden="true"><g fill="#B6FF00"><rect x="0" y="33" width="100" height="100" rx="10"/><path d="M138 0 L207 0 Q216 0 216 9 L216 111 L194 133 L125 133 Q116 133 116 124 L116 22 Z"/><rect x="0" y="149" width="100" height="100" rx="10"/><rect x="116" y="149" width="100" height="100" rx="10"/></g></svg>
-      <span class="logo__name">СтройАутсорс<small>РАЗНОРАБОЧИЕ · МОСКВА И МО</small></span>
+      <span class="logo__name">СтройАутсорс<small>рабочие на стройку, склад и производство</small></span>
     </a>
     <nav class="main-nav" id="siteNav" aria-label="Основная навигация">
-      <a href="raznorabochie-na-stroyku/">На стройку</a>
-      <a href="dlya-chastnyh-lic/">Частным лицам</a>
-      <a href="srochno/">Срочно</a>
-      <a href="kak-rabotaem/">Как работаем</a>
+      <a href="raznorabochie-na-stroyku/">Разнорабочие</a>
+      <a href="kak-rabotaem/">Аутсорсинг</a>
       <a href="ceny/">Цены</a>
+      <a href="#about">О компании</a>
       <a href="kontakty/">Контакты</a>
     </nav>
-    <a class="header-phone" href="tel:+79860898560">+7 (986) 089-85-60</a>
+    <a class="header-phone" href="tel:+79860898560"><span>+7 (986) 089-85-60</span><small>Ежедневно 07:00–23:00 МСК</small></a>
     <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main>
-  <!-- 1. Hero -->
-  <section class="hero hero--photo">
+  <div class="container home-geo" aria-label="География работ">Москва и Московская область</div>
+
+  <section class="home-hero" aria-labelledby="h1">
+    <div class="container home-hero__grid">
+      <div class="home-hero__copy reveal">
+        <p class="home-kicker">Строительные и подсобные работы</p>
+        <h1 id="h1">Разнорабочие на стройку<br>с выходом на следующий день</h1>
+        <p class="home-lead">Не хватает рабочих, сорвался выход бригады или вырос объём работ? Организуем выход людей на ваш объект</p>
+        <div class="home-actions">
+          <a class="btn btn--primary btn--lg btn--call" href="#zayavka">Заказать рабочих</a>
+          <a class="btn btn--outline-light btn--lg" href="tel:+79860898560">Позвонить</a>
+          <button class="btn btn--outline-light btn--lg" type="button" data-write>Написать</button>
+        </div>
+        <div class="home-metrics" aria-label="Ключевые условия">
+          <div><strong>От 1</strong><span>до нескольких сотен рабочих на объект</span></div>
+          <div><strong>4–12 часов</strong><span>замена с момента звонка с объекта</span></div>
+          <div><strong>7 дней</strong><span>в неделю работаем</span></div>
+          <div><strong>07:00–23:00</strong><span>принимаем заказы по МСК</span></div>
+        </div>
+        <div class="home-under"><p>Разовые заказы и постоянные бригады</p><a href="#price">Стоимость рассчитываем индивидуально →</a></div>
+      </div>
+      <figure class="home-photo home-photo--hero reveal">
+        <img src="assets/img/photos/oranzhevye-kaski.webp" alt="Рабочие в оранжевых касках на строительной площадке" width="1400" height="788" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <section class="home-section" id="tasks">
     <div class="container">
+      <div class="home-section__head">
+        <h2>Помогаем избежать простоев на строительных объектах</h2>
+        <p>Когда на объекте не хватает рабочих, нарушается график строительства и задерживается выполнение смежных работ. Вместо контроля стройки прораб вынужден заниматься поиском людей</p>
+      </div>
+      <div class="problem-grid home-problems">
+        <article class="problem reveal"><span class="number">01</span><h3>Бригада не вышла на объект</h3><p>Организуем выход рабочих, чтобы вам не пришлось самостоятельно искать людей и переносить запланированные работы</p></article>
+        <article class="problem reveal"><span class="number">02</span><h3>Не успеваете выполнить работы в срок</h3><p>Подключим дополнительных рабочих для выполнения подсобных задач и помощи основной строительной бригаде</p></article>
+        <article class="problem reveal"><span class="number">03</span><h3>Привезли материалы, а разгружать некому</h3><p>Организуем погрузку, разгрузку, перенос и перемещение строительных материалов</p></article>
+        <article class="problem reveal"><span class="number">04</span><h3>Рабочие постоянно меняются</h3><p>При долгосрочном сотрудничестве закрепляем постоянную бригаду. Прорабу не нужно ежедневно объяснять новым людям одни и те же задачи</p></article>
+        <article class="problem reveal"><span class="number">05</span><h3>Увеличился объём строительных работ</h3><p>Согласуем необходимую численность дополнительной бригады и сроки выхода рабочих</p></article>
+        <article class="problem problem-cta reveal"><h3>Нужно решить вопрос с рабочими?</h3><p>Обсудим задачу и согласуем выход на объект</p><a class="btn btn--primary" href="#zayavka">Обсудить заказ →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-section section--gray" id="services">
+    <div class="container">
+      <div class="home-section__head">
+        <h2>Строительные и подсобные работы</h2>
+        <p>В Москве и Московской области. Разовые заказы и регулярное сотрудничество</p>
+      </div>
+      <div class="home-services">
+        <article class="home-service reveal">
+          <figure class="home-photo"><img src="assets/img/photos/rassvet-ploshchadka.webp" alt="Рабочие на строительной площадке утром" width="1400" height="788" loading="lazy"></figure>
+          <div><h3>Разнорабочие</h3><p>Строительные, подсобные и вспомогательные работы. Подготовка площадок, помощь бригадам, перемещение материалов и уборка территории. От одного рабочего</p><a href="raznorabochie-na-stroyku/">Подробнее →</a></div>
+        </article>
+        <article class="home-service reveal">
+          <figure class="home-photo"><img src="assets/img/photos/utro-brigada.webp" alt="Бригада рабочих у автомобиля перед выездом" width="1400" height="788" loading="lazy"></figure>
+          <div><h3>Строительный аутсорсинг</h3><p>Регулярные работы для строительных компаний и генподрядчиков. Закрепление бригады, согласованный график и организация замены</p><a href="kak-rabotaem/">Подробнее →</a></div>
+        </article>
+        <article class="home-service reveal">
+          <figure class="home-photo"><img src="assets/img/photos/perenos-materialov.webp" alt="Рабочие переносят строительные материалы" width="1400" height="788" loading="lazy"></figure>
+          <div><h3>Грузчики на строительные объекты</h3><p>Погрузка и разгрузка стройматериалов, перенос грузов, перемещение материалов внутри объекта и помощь при поставках</p><a href="raznorabochie-na-stroyku/">Подробнее →</a></div>
+        </article>
+        <article class="home-service reveal">
+          <figure class="home-photo"><img src="assets/img/photos/zima-sneg.webp" alt="Рабочие вручную убирают снег на территории" width="1400" height="1050" loading="lazy"></figure>
+          <div><h3>Ручная уборка снега</h3><p>Очистка строительных площадок, проходов и прилегающих территорий. Разовые работы после снегопада и регулярная уборка</p><a href="uborka-snega/">Подробнее →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-section">
+    <div class="container home-work-panel reveal">
       <div>
-        <div class="hero__eyebrow">
-          <span class="accent-bar" aria-hidden="true"></span>
-          <span class="mono-label mono-label--light">Разнорабочие · Москва и МО</span>
-        </div>
-        <svg class="logo-anim" viewBox="0 0 216 249" width="72" height="84" role="img" aria-label="СтройАутсорс" style="margin-bottom:var(--s5)">
-          <g fill="#B6FF00">
-            <rect class="lm-tl" x="0" y="33" width="100" height="100" rx="10"/>
-            <path class="lm-tr" d="M138 0 L207 0 Q216 0 216 9 L216 111 L194 133 L125 133 Q116 133 116 124 L116 22 Z"/>
-            <rect class="lm-bl" x="0" y="149" width="100" height="100" rx="10"/>
-            <rect class="lm-br" x="116" y="149" width="100" height="100" rx="10"/>
-          </g>
-        </svg>
-        <h1>Нужны рабочие на объект?<br>Договорились — вышли</h1>
-        <p class="hero__sub">Разгрузить материалы, усилить бригаду, расчистить участок, разобрать гараж или вынести строительный мусор. Согласуем количество людей, задачи, стоимость и время выхода.</p>
-        <div class="contact-actions reveal" data-contact-actions>
-  <a class="btn btn--primary btn--lg btn--call" href="tel:+79860898560"><span class="contact-ico" aria-hidden="true">☎</span><span>Позвонить: +7 (986) 089-85-60</span></a>
-  <div class="messenger-links" data-messenger-links hidden></div>
-  <a class="btn btn--outline-light btn--lg" href="#zayavka">Перезвоните мне</a>
-</div>
-        <p class="hero__note">Смена 8 часов · условия и стоимость согласуем до выхода</p>
+        <h2>Работы, которые можно поручить нашей бригаде</h2>
+        <p>Нужны рабочие для других задач на объекте? Уточним характер работ и возможность выполнения заказа</p>
+        <a class="btn btn--navy" href="#zayavka">Оставить заявку</a>
       </div>
-      <div class="hero__form-card">
-        <h3>Перезвоните мне</h3>
-        <p class="small">Оставьте телефон — менеджер перезвонит и уточнит детали голосом.</p>
-        <form class="form-card callback-form reveal" data-lead action="send.php" method="post" novalidate>
-        <input type="hidden" name="form_type" value="hero">
+      <div class="home-work-list">
+        <span>Подготовка строительных площадок</span><span>Разгрузка стройматериалов</span><span>Погрузочные работы</span><span>Перенос и перемещение грузов</span><span>Помощь строительным бригадам</span><span>Вынос строительного мусора</span><span>Подсобные работы</span><span>Уборка строительных площадок</span><span>Ручная уборка снега</span><span>Вспомогательные работы при поставках</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-section section--navy">
+    <div class="container">
+      <div class="home-section__head">
+        <h2>Как мы организуем работу на ваших объектах</h2>
+        <p>От первого обращения до выполнения работ и решения вопросов на объекте</p>
+      </div>
+      <div class="adv-grid home-adv">
+        <article class="adv reveal"><h3>Рабочие уже завтра</h3><p>Принимаем заказы ежедневно с 07:00 до 23:00 МСК. Организуем выход на следующий день после согласования заказа</p></article>
+        <article class="adv reveal"><h3>Замена за 4–12 часов</h3><p>Если рабочий не вышел, организуем замену в течение 4–12 часов с момента звонка с объекта</p></article>
+        <article class="adv reveal"><h3>Постоянные бригады</h3><p>Закрепляем рабочих за объектом при долгосрочном сотрудничестве, чтобы прорабу не приходилось ежедневно объяснять задачи заново</p></article>
+        <article class="adv reveal"><h3>Собственные рабочие</h3><p>Принимаем заявки от одного рабочего до нескольких сотен человек на объект. Крупные объёмы согласовываем индивидуально</p></article>
+        <article class="adv reveal"><h3>Юридическое оформление</h3><p>Все вопросы юридического оформления рабочих берём на себя</p></article>
+        <article class="adv reveal"><h3>Договор и документы</h3><p>Предоставляем необходимый комплект закрывающих документов в соответствии с договором</p></article>
+        <article class="adv reveal"><h3>Бригадир и контроль работ</h3><p>По запросу можем организовать бригадира и специалиста по контролю выполнения работ</p></article>
+        <article class="adv reveal"><h3>Спецодежда и СИЗ</h3><p>При необходимости обеспечиваем рабочих спецодеждой и средствами защиты с учётом характера работ и обязательных требований безопасности</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-section" id="zayavka">
+    <div class="container home-call-panel reveal">
+      <div>
+        <h2>Рабочие нужны уже завтра?</h2>
+        <p>Оставьте заявку сегодня. Менеджер оперативно свяжется с вами, рассчитает стоимость и согласует выход рабочих</p>
+        <a class="home-call-tel" href="tel:+79860898560">+7 (986) 089-85-60</a>
+        <span>Ежедневно 07:00–23:00 МСК</span>
+      </div>
+      <form class="form-card callback-form" data-lead action="send.php" method="post" novalidate>
+        <input type="hidden" name="form_type" value="urgent">
         <div class="hp-field" aria-hidden="true"><label>Не заполняйте<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-        <div class="field">
-          <label for="hero-phone">Телефон <span class="req">*</span></label>
-          <input id="hero-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required autocomplete="tel">
-          <span class="error-msg">Введите российский номер телефона</span>
+        <div class="form-grid">
+          <div class="field"><label for="urgent-name">Ваше имя</label><input id="urgent-name" name="name" autocomplete="name" placeholder="Ваше имя"></div>
+          <div class="field"><label for="urgent-phone">Номер телефона <span class="req">*</span></label><input id="urgent-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required><span class="error-msg">Введите российский номер телефона</span></div>
         </div>
-        <div class="check-row" style="margin-top:var(--s5)">
-          <input id="hero-consent" type="checkbox" name="consent" value="1" required>
-          <label for="hero-consent">Даю согласие ООО «ММ +» на обработку моих персональных данных для обратного звонка. <a href="soglasie-klienta/" target="_blank" rel="noopener">Согласие</a> · <a href="politika-personalnyh-dannyh/" target="_blank" rel="noopener">Политика</a></label>
-        </div>
-        <button class="btn btn--primary btn--lg btn--block" type="submit" style="margin-top:var(--s5)">Перезвоните мне</button>
+        <div class="check-row"><input id="urgent-consent" type="checkbox" name="consent" value="1" required><label for="urgent-consent">Даю согласие на обработку персональных данных. <a href="soglasie-klienta/" target="_blank" rel="noopener">Документ</a></label></div>
+        <button class="btn btn--primary btn--lg btn--block" type="submit">Оставить заявку →</button>
         <div class="form-msg form-msg--err" role="alert"></div>
       </form>
-        <div class="form-success">
-          <svg class="sig" viewBox="0 0 216 249" width="72" height="84" aria-hidden="true"><g fill="#B6FF00"><rect class="lm-tl" x="0" y="33" width="100" height="100" rx="10"/><path class="lm-tr" d="M138 0 L207 0 Q216 0 216 9 L216 111 L194 133 L125 133 Q116 133 116 124 L116 22 Z"/><rect class="lm-bl" x="0" y="149" width="100" height="100" rx="10"/><rect class="lm-br" x="116" y="149" width="100" height="100" rx="10"/></g></svg>
-          <h3>Заявка отправлена</h3>
-          <p class="lead" style="margin-top:var(--s3)">Мы свяжемся с вами по указанному номеру.</p>
-        </div>
+      <div class="form-success"><h3>Спасибо, ваша заявка отправлена!</h3><p class="lead">С вами свяжутся с нашего рабочего номера <a href="tel:+79860898560">+7 (986) 089-85-60</a>. Пожалуйста, возьмите трубку, когда мы позвоним</p></div>
+    </div>
+  </section>
+
+  <section class="home-section section--gray">
+    <div class="container home-econ">
+      <div class="reveal"><h2>Сократите расходы, связанные с нехваткой рабочих</h2><p>При нехватке людей компания продолжает оплачивать аренду оборудования и техники, задерживаются смежные работы, увеличивается нагрузка на руководителей участков</p><p>Особенно сложно планировать строительство, когда численность рабочих постоянно меняется</p><a class="btn btn--navy" href="#price">Получить коммерческое предложение</a></div>
+      <div class="home-econ-list reveal"><h3>При сотрудничестве со СтройАутсорс вы можете:</h3><ul><li>Привлекать дополнительных рабочих на периоды увеличения нагрузки</li><li>Не содержать избыточную численность сотрудников при снижении объёмов работ</li><li>Сократить время прораба на поиск и организацию выхода рабочих</li><li>Планировать расходы на подсобные и вспомогательные работы</li><li>Использовать постоянную бригаду, знакомую с особенностями объекта</li><li>Оперативно решать вопросы замены через менеджера</li></ul></div>
+    </div>
+  </section>
+
+  <section class="home-section section--navy home-corp">
+    <div class="container home-corp__grid">
+      <div class="reveal"><span>Строительным компаниям и генподрядчикам</span><h2>Постоянные бригады на весь период строительства</h2><p>При заключении долгосрочного договора закрепляем за вашим объектом постоянную бригаду. Рабочие знакомятся с территорией, требованиями и порядком выполнения работ</p><p>Изменение графика, численности бригады и замена рабочих решаются через ответственного менеджера</p><div class="home-actions"><a class="btn btn--primary" href="#zayavka">Обсудить сотрудничество</a><a class="btn btn--outline-light" href="kak-rabotaem/">Подробнее</a></div></div>
+      <div class="home-corp__side reveal"><h3>Предлагаем обсудить</h3><span>Регулярные рабочие смены</span><span>Долгосрочные договоры</span><span>Работы на крупных объектах</span><span>Комплектование дополнительных бригад</span><span>Работы на нескольких объектах</span><span>Индивидуальные условия сотрудничества</span></div>
+    </div>
+  </section>
+
+  <section class="home-section" id="price">
+    <div class="container home-price">
+      <div class="reveal"><h2>Получите расчёт стоимости работ на вашем объекте</h2><p>Рассчитаем стоимость с учётом реального объёма работ, необходимого количества рабочих, графика и расположения объекта</p><p>Для строительных компаний и постоянных заказчиков обсуждаем индивидуальные условия сотрудничества</p><div class="home-price-factors"><span>Количество рабочих</span><span>Объём и характер работ</span><span>График</span><span>Расположение объекта</span></div></div>
+      <form class="form-card callback-form reveal" data-lead action="send.php" method="post" novalidate>
+        <input type="hidden" name="form_type" value="price">
+        <div class="hp-field" aria-hidden="true"><label>Не заполняйте<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <h3>Узнать стоимость</h3><p class="small">Менеджер оперативно свяжется с вами и подготовит расчёт</p>
+        <div class="field"><label for="price-name">Ваше имя</label><input id="price-name" name="name" autocomplete="name" placeholder="Ваше имя"></div>
+        <div class="field"><label for="price-phone">Номер телефона <span class="req">*</span></label><input id="price-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required><span class="error-msg">Введите российский номер телефона</span></div>
+        <div class="check-row"><input id="price-consent" type="checkbox" name="consent" value="1" required><label for="price-consent">Даю согласие на обработку персональных данных. <a href="soglasie-klienta/" target="_blank" rel="noopener">Документ</a></label></div>
+        <button class="btn btn--primary btn--lg btn--block" type="submit">Оставить заявку →</button><div class="form-msg form-msg--err" role="alert"></div>
+      </form>
+      <div class="form-success"><h3>Спасибо, ваша заявка отправлена!</h3><p class="lead">С вами свяжутся с нашего рабочего номера <a href="tel:+79860898560">+7 (986) 089-85-60</a>. Пожалуйста, возьмите трубку, когда мы позвоним</p></div>
+    </div>
+  </section>
+
+  <section class="home-section section--gray">
+    <div class="container">
+      <div class="home-section__head"><h2>От первого обращения до выхода рабочих на объект</h2></div>
+      <div class="steps steps--anim home-steps">
+        <article class="step reveal"><span class="step-num">01</span><h3>Принимаем заявку</h3><p>Вы звоните или оставляете заявку на сайте. Менеджер оперативно связывается с вами</p></article>
+        <article class="step reveal"><span class="step-num">02</span><h3>Уточняем задачу</h3><p>Обсуждаем виды работ, количество рабочих, расположение объекта, график и требования</p></article>
+        <article class="step reveal"><span class="step-num">03</span><h3>Согласовываем условия</h3><p>Рассчитываем стоимость, определяем сроки и условия договора</p></article>
+        <article class="step reveal"><span class="step-num">04</span><h3>Организуем выход</h3><p>Рабочие выходят на объект на следующий день после согласования заказа</p></article>
+        <article class="step reveal"><span class="step-num">05</span><h3>Сопровождаем работы</h3><p>Менеджер остаётся на связи, организует замену и согласовывает изменения графика и численности</p></article>
+        <article class="step reveal"><span class="step-num">06</span><h3>Закрываем работы</h3><p>Приёмка и предоставление согласованных документов в соответствии с договором</p></article>
+      </div>
+      <a class="btn btn--navy home-process-btn" href="#zayavka">Заказать рабочих →</a>
+    </div>
+  </section>
+
+  <section class="home-section" id="about">
+    <div class="container home-about">
+      <div class="home-about__brand reveal"><svg viewBox="0 0 216 249" aria-hidden="true"><g fill="#B6FF00"><rect x="0" y="33" width="100" height="100" rx="10"/><path d="M138 0 L207 0 Q216 0 216 9 L216 111 L194 133 L125 133 Q116 133 116 124 L116 22 Z"/><rect x="0" y="149" width="100" height="100" rx="10"/><rect x="116" y="149" width="100" height="100" rx="10"/></g></svg><strong>СтройАутсорс</strong><span>рабочие на стройку, склад и производство</span></div>
+      <div class="reveal"><h2>О компании</h2><p>«СтройАутсорс» специализируется на организации строительных, подсобных и вспомогательных работ в Москве и Московской области</p><p>Работаем со строительными компаниями, генподрядчиками, подрядными организациями и заказчиками, которым необходимы рабочие для выполнения отдельных задач</p><p>Особое внимание уделяем скорости обработки заказов, организации выхода рабочих и сопровождению клиентов в процессе сотрудничества. Рассматриваем заявки от одного рабочего и долгосрочные договоры</p><a href="kak-rabotaem/">Подробнее о компании →</a></div>
+    </div>
+  </section>
+
+  <section class="home-section section--gray">
+    <div class="container">
+      <div class="home-section__head"><h2>Частые вопросы</h2></div>
+      <div class="faq home-faq">
+        <details class="reveal"><summary>Как быстро рабочие могут выйти на объект?</summary><p class="faq-a">На следующий день после согласования заказа. Принимаем заказы ежедневно с 07:00 до 23:00 по московскому времени</p></details>
+        <details class="reveal"><summary>Можно ли заказать одного разнорабочего?</summary><p class="faq-a">Да, принимаем заявки от одного рабочего. Необязательно заказывать целую бригаду для небольшой задачи</p></details>
+        <details class="reveal"><summary>Можно ли заказать рабочих на один день?</summary><p class="faq-a">Да. Работаем с разовыми заказами и регулярными сменами</p></details>
+        <details class="reveal"><summary>Можно ли заключить договор на длительный период?</summary><p class="faq-a">Да. Согласовываем график, объёмы и стоимость работ. Закрепляем за вашим объектом постоянную бригаду</p></details>
+        <details class="reveal"><summary>Что делать, если рабочий не вышел на объект?</summary><p class="faq-a">Свяжитесь с ответственным менеджером. Организуем замену в течение 4–12 часов с момента звонка с объекта</p></details>
+        <details class="reveal"><summary>Как узнать стоимость работ?</summary><p class="faq-a">Позвоните или оставьте заявку на сайте. Менеджер оперативно свяжется с вами, уточнит задачу и рассчитает стоимость</p></details>
       </div>
     </div>
   </section>
 
-  <!-- 2. Знакомо? -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <span class="mono-label">Знакомо?</span>
-        <h2>Узнаёте свою ситуацию?</h2>
-        <p class="lead">Такие сценарии случаются на каждом объекте. Мы работаем именно с ними.</p>
-      </div>
-      <div class="pain-grid">
-        <article class="pain-card reveal">
-          <span class="pain-label">Утро · объект</span>
-          <span class="pain-time">07:40</span>
-          <p>Договорились с шестью рабочими — к началу смены пришли четверо. Бригада стоит, сроки горят.</p>
-        </article>
-        <article class="pain-card reveal">
-          <span class="pain-label">Разгрузка · срочно</span>
-          <span class="pain-time">10:00</span>
-          <p>Обещали бригаду на разгрузку фуры — приехали двое. Материалы стоят под дождём, прораб ждёт.</p>
-        </article>
-        <article class="pain-card reveal">
-          <span class="pain-label">Конец месяца</span>
-          <span class="pain-time">×2</span>
-          <p>Сумма в счёте оказалась заметно больше той, что согласовали в начале. Разбираться приходится задним числом.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. Какие задачи закрываем -->
-  <section class="section section--gray">
-    <div class="container">
-      <div class="section-head">
-        <span class="mono-label">Направления</span>
-        <h2>Какие задачи закрываем</h2>
-        <p class="lead">Два основных сценария — для строительных компаний и для частных заказчиков.</p>
-      </div>
-      <div class="dir-grid">
-        <article class="dir-card dir-card--dark reveal">
-          <div class="dir-card__media"><img src="assets/img/photos/oranzhevye-kaski.webp" alt="Строительная площадка, рабочие в оранжевых касках" loading="lazy" width="1400" height="788"></div>
-          <div class="dir-card__body">
-          <svg class="dir-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/><path d="M9 10h.01M15 10h.01M9 14h.01M15 14h.01"/></svg>
-          <h3>На стройке</h3>
-          <p>Разнорабочие для строительных компаний, генподрядчиков и прорабов — на разовую смену, несколько дней или регулярно.</p>
-          <ul>
-            <li>Разгрузка и подъём материалов</li>
-            <li>Вынос строительного мусора</li>
-            <li>Подготовка и уборка площадки</li>
-            <li>Помощь мастерам и бригадам</li>
-          </ul>
-          <a class="btn btn--navy" href="raznorabochie-na-stroyku/">Подробнее</a>
-          </div>
-        </article>
-        <article class="dir-card reveal">
-          <div class="dir-card__media"><img src="assets/img/photos/perenos-materialov.webp" alt="Рабочие переносят строительные материалы" loading="lazy" width="1400" height="788"></div>
-          <div class="dir-card__body">
-          <svg class="dir-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg>
-          <h3>Для дома и участка</h3>
-          <p>Подсобные рабочие для владельцев домов, дач, гаражей и участков — без посредников и лишних обещаний.</p>
-          <ul>
-            <li>Разбор и расчистка гаража, сарая</li>
-            <li>Уборка и разбор территории</li>
-            <li>Разгрузка стройматериалов</li>
-            <li>Помощь при ремонте и строительстве</li>
-          </ul>
-          <a class="btn btn--outline-dark" href="dlya-chastnyh-lic/">Подробнее</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. Как выводим людей -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <span class="mono-label">Процесс</span>
-        <h2>Как мы выводим людей</h2>
-        <p class="lead">Пять шагов от первого звонка до завершения работ. Без «чёрных ящиков».</p>
-      </div>
-      <div class="steps steps--anim">
-        <div class="step reveal"><span class="step-num">01</span><h3>Звонок и задача</h3><p>Вы описываете, сколько людей нужно, куда и что делать. Уточняем детали в одном разговоре.</p></div>
-        <div class="step reveal"><span class="step-num">02</span><h3>Цена и договорённости</h3><p>Согласуем стоимость, график и объём работ. Цена в договоре — цена в счёте.</p></div>
-        <div class="step reveal"><span class="step-num">03</span><h3>Подтверждение</h3><p>Когда выход подтверждён, сообщаем состав бригады и точное время прибытия.</p></div>
-        <div class="step reveal"><span class="step-num">04</span><h3>Выход на объект</h3><p>Рабочие приезжают в согласованное время. Бригадир на связи с вашим ответственным.</p></div>
-        <div class="step reveal"><span class="step-num">05</span><h3>Завершение работ</h3><p>Завершаем работы, сверяем фактический объём и передаём документы.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. Что входит -->
-  <section class="section section--navy mod-pattern">
-    <div class="container">
-      <div class="section-head">
-        <span class="mono-label mono-label--lime">Условия</span>
-        <h2>Что входит в согласованные условия</h2>
-        <p class="lead">Всё, что влияет на выход и стоимость, фиксируем до начала работ — а не после.</p>
-      </div>
-      <div class="terms-grid">
-        <div class="term-card term-card--lime reveal">
-          <div class="term-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-          <div><h4>Время работы</h4><p>Длительность смены и график фиксируем в согласованных условиях.</p></div>
-        </div>
-        <div class="term-card term-card--lime reveal">
-          <div class="term-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h13v9H1z"/><path d="M14 11h4l3 3v3h-7"/><circle cx="6" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></svg></div>
-          <div><h4>Логистика до объекта</h4><p>Как рабочие добираются до площадки и в какие часы — уточняем заранее.</p></div>
-        </div>
-        <div class="term-card term-card--lime reveal">
-          <div class="term-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></div>
-          <div><h4>Порядок замены</h4><p>Если кто-то не вышел — есть понятный порядок замены, о котором договариваемся до старта.</p></div>
-        </div>
-        <div class="term-card term-card--lime reveal">
-          <div class="term-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></div>
-          <div><h4>Контакт с ответственным</h4><p>На объекте всегда есть человек, с которым можно решить вопрос по ходу смены.</p></div>
-        </div>
-        <div class="term-card term-card--lime reveal">
-          <div class="term-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg></div>
-          <div><h4>Документы по работам</h4><p>Фиксируем выполненные работы. По итогам — счёт и акт при применимости.</p></div>
-        </div>
-        <div class="term-card term-card--lime reveal">
-          <div class="term-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <div><h4>Фиксация цены</h4><p>Стоимость и состав работ фиксируем в договоре до выхода — без доплат «потом».</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. Если планы изменились -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <span class="mono-label">Гибкость</span>
-        <h2>Если планы изменились</h2>
-        <p class="lead">Стройка живёт по своим законам. Главное — позвонить ответственному менеджеру, а не искать новых людей в панике.</p>
-      </div>
-      <div class="scen-grid">
-        <article class="scen-card reveal">
-          <span class="scen-tag">Сценарий</span>
-          <h3>Нужны дополнительные люди</h3>
-          <p>Объём работ вырос: добавилась разгрузка, затянулся этап. Нужны ещё руки на те же дни.</p>
-          <p class="scen-do"><strong>Что делаем:</strong> менеджер проверяет, сколько человек реально можно вывести дополнительно, и согласует с вами новые условия до их выхода.</p>
-        </article>
-        <article class="scen-card reveal">
-          <span class="scen-tag">Сценарий</span>
-          <h3>Нужно меньше людей</h3>
-          <p>Работы завершились раньше или часть бригады больше не нужна — график сдвинулся.</p>
-          <p class="scen-do"><strong>Что делаем:</strong> предупреждаете менеджера — корректируем смены и стоимость по согласованным правилам договора.</p>
-        </article>
-        <article class="scen-card reveal">
-          <span class="scen-tag">Сценарий</span>
-          <h3>Кто-то не вышел</h3>
-          <p>Из согласованного состава не пришёл один или несколько рабочих.</p>
-          <p class="scen-do"><strong>Что делаем:</strong> запускаем порядок замены, о котором договаривались заранее, и сообщаем вам новый фактический состав.</p>
-        </article>
-        <article class="scen-card reveal">
-          <span class="scen-tag">Сценарий</span>
-          <h3>Работа продолжается несколько недель</h3>
-          <p>Разгрузка, уборка или подсобные работы растянулись на длительный срок.</p>
-          <p class="scen-do"><strong>Что делаем:</strong> переводим разовый заказ в регулярный график с постоянным составом и понятной оплатой по сменам.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 7. Роли -->
-  <section class="section section--gray">
-    <div class="container">
-      <div class="section-head">
-        <span class="mono-label">Для кого</span>
-        <h2>Кому мы помогаем</h2>
-      </div>
-      <div class="role-grid">
-        <div class="role-card reveal">
-          <span class="role-for">Прораб</span>
-          <h3>Когда бригада подводит</h3>
-          <p>Люди не вышли, а план на день расписан. Дозвонитесь до нас — подберём состав под ваши задачи и время.</p>
-        </div>
-        <div class="role-card reveal">
-          <span class="role-for">Генподрядчик</span>
-          <h3>Когда нужен объём</h3>
-          <p>Разгрузка, вынос мусора, подготовка площадок на нескольких объектах. Согласуем численность и график под график работ.</p>
-        </div>
-        <div class="role-card reveal">
-          <span class="role-for">Частный заказчик</span>
-          <h3>Когда руки нужны дома</h3>
-          <p>Разобрать гараж, вывезти хлам, расчистить участок, помочь при ремонте. Объясните задачу — скажем, кто и за сколько это сделает.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 8. Документы -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <span class="mono-label">Прозрачность</span>
-        <h2>Документы и прозрачность</h2>
-        <p class="lead">Работаем по договору. Все условия — письменно, до выхода людей.</p>
-      </div>
-      <div class="doc-grid">
-        <div class="doc-item reveal"><div class="term-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><p>Договор с объёмом и стоимостью</p></div>
-        <div class="doc-item reveal"><div class="term-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><p>Фиксация фактического выхода</p></div>
-        <div class="doc-item reveal"><div class="term-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6"/></svg></div><p>Счёт и акт при применимости</p></div>
-        <div class="doc-item reveal"><div class="term-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><p>Подтверждение состава в мессенджере или звонке</p></div>
-      </div><article class="contract-preview reveal"><div class="contract-preview__copy"><span class="mono-label">Будущий образец</span><h3>Образец договора оказания услуг</h3><p>Компонент готов для загрузки утверждённого PDF-договора. Пока файл не предоставлен, кнопка скачивания не выводится.</p></div><div class="contract-preview__paper" aria-hidden="true"><span></span><span></span><span></span></div></article>
-    </div>
-  </section>
-
-  <!-- 8.6 Сезон: уборка снега -->
-  <section class="section section--gray">
-    <div class="container">
-      <div class="season reveal">
-        <div>
-          <span class="mono-label">Сезон · Москва и область</span>
-          <h2 style="margin:var(--s3) 0 var(--s4)">Уборка снега вручную</h2>
-          <p class="lead" style="margin-bottom:var(--s6)">Расчистка дорожек, проходов и площадок — разово и на весь сезон. Без спецтехники и обещаний «сами вывезем».</p>
-          <a class="btn btn--navy" href="uborka-snega/">Подробнее об услуге</a>
-        </div>
-        <figure class="photo"><img src="assets/img/photos/zima-sneg.webp" alt="Зимняя бригада расчищает снег вручную" loading="lazy" width="1400" height="1050"><figcaption>Ручная расчистка бригадой</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- 9. FAQ -->
-  <section class="section section--gray">
-    <div class="container">
-      <div class="section-head section-head--center">
-        <span class="mono-label">FAQ</span>
-        <h2>Частые вопросы</h2>
-      </div>
-      <div class="faq">
-        <details class="reveal">
-          <summary>Можно ли заказать рабочих срочно, на сегодня?</summary>
-          <p class="faq-a">Позвоните и скажите, сколько людей, адрес, к какому часу и что делать. В разговоре честно скажем, какой выход реально возможен — без обещаний «сегодня везде».</p>
-        </details>
-        <details class="reveal">
-          <summary>Работаете ли вы на одну смену?</summary>
-          <p class="faq-a">Да. Разгрузка, уборка, разбор гаража — частые разовые заказы на одну смену. Также берём работу на несколько дней и регулярно.</p>
-        </details>
-        <details class="reveal">
-          <summary>Сколько рабочих можно заказать?</summary>
-          <p class="faq-a">От одного человека до полноценной бригады. Точное количество зависит от задачи, района и даты — подтверждаем при расчёте.</p>
-        </details>
-        <details class="reveal">
-          <summary>Что именно делают ваши рабочие?</summary>
-          <p class="faq-a">Подсобные и вспомогательные работы: разгрузка и подъём материалов, вынос мусора, уборка и подготовка площадки, демонтаж несложных конструкций, помощь мастерам. Квалифицированные работы (электрика, сварка, отделка) не выполняем.</p>
-        </details>
-        <details class="reveal">
-          <summary>Что делать, если кто-то из бригады не выйдет?</summary>
-          <p class="faq-a">Порядок замены согласуется до начала работ. Менеджер организует замену и сообщает вам фактический состав.</p>
-        </details>
-        <details class="reveal">
-          <summary>Как устроена оплата?</summary>
-          <p class="faq-a">Стоимость согласуется до выхода и фиксируется в договоре. По итогам смены — счёт и акт при применимости. Точные условия для вашего заказа озвучим при расчёте.</p>
-        </details>
-        <details class="reveal">
-          <summary>Работаете ли вы с частными лицами?</summary>
-          <p class="faq-a">Да: гаражи, сараи, участки, заборы, разбор и уборка после ремонта, помощь при строительстве дома. Мы предоставляем разнорабочих и подсобников — строительство «под ключ» не выполняем.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- 10. Финальная форма -->
-  <section class="section section--navy" id="zayavka">
-    <div class="container">
-      <div class="section-head">
-        <span class="mono-label mono-label--lime">Заявка</span>
-        <h2>Перезвоните мне</h2>
-        <p class="lead">Оставьте номер — менеджер перезвонит и согласует детали голосом. Или просто позвоните: <a href="tel:+79860898560" style="color:var(--lime-500);font-weight:700">+7 (986) 089-85-60</a></p>
-      </div>
+  <section class="home-section section--navy">
+    <div class="container home-final">
+      <div class="reveal"><h2>Заказать рабочих на объект</h2><p>Оставьте заявку. Менеджер оперативно свяжется с вами, рассчитает стоимость и согласует сроки выхода рабочих</p><p><a href="tel:+79860898560">+7 (986) 089-85-60</a><br><a href="mailto:info@stroyautsors.ru">info@stroyautsors.ru</a><br>Ежедневно 07:00–23:00 МСК</p><div class="home-actions"><a class="btn btn--primary" href="tel:+79860898560">Позвонить</a><button class="btn btn--outline-light" type="button" data-write>Написать</button></div><p class="small">Адрес офиса: 127410, г. Москва, вн. тер. г. муниципальный округ Алтуфьевский, Алтуфьевское шоссе, дом 79А, строение 3, помещение 9/1/4</p></div>
       <form class="form-card form-card--on-dark callback-form reveal" data-lead action="send.php" method="post" novalidate>
-        <input type="hidden" name="form_type" value="main">
+        <input type="hidden" name="form_type" value="final">
         <div class="hp-field" aria-hidden="true"><label>Не заполняйте<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-        <div class="field">
-          <label for="main-phone">Телефон <span class="req">*</span></label>
-          <input id="main-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required autocomplete="tel">
-          <span class="error-msg">Введите российский номер телефона</span>
-        </div>
-        <div class="check-row" style="margin-top:var(--s5)">
-          <input id="main-consent" type="checkbox" name="consent" value="1" required>
-          <label for="main-consent">Даю согласие ООО «ММ +» на обработку моих персональных данных для обратного звонка. <a href="soglasie-klienta/" target="_blank" rel="noopener">Согласие</a> · <a href="politika-personalnyh-dannyh/" target="_blank" rel="noopener">Политика</a></label>
-        </div>
-        <button class="btn btn--primary btn--lg btn--block" type="submit" style="margin-top:var(--s5)">Перезвоните мне</button>
-        <div class="form-msg form-msg--err" role="alert"></div>
+        <div class="field"><label for="final-name">Ваше имя</label><input id="final-name" name="name" autocomplete="name" placeholder="Ваше имя"></div>
+        <div class="field"><label for="final-phone">Номер телефона <span class="req">*</span></label><input id="final-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required><span class="error-msg">Введите российский номер телефона</span></div>
+        <div class="check-row"><input id="final-consent" type="checkbox" name="consent" value="1" required><label for="final-consent">Даю согласие на обработку персональных данных. <a href="soglasie-klienta/" target="_blank" rel="noopener">Документ</a></label></div>
+        <button class="btn btn--primary btn--lg btn--block" type="submit">Оставить заявку →</button><div class="form-msg form-msg--err" role="alert"></div>
       </form>
-      <div class="form-success" style="max-width:640px;margin:var(--s5) auto 0">
-        <svg class="sig" viewBox="0 0 216 249" width="72" height="84" aria-hidden="true"><g fill="#B6FF00"><rect class="lm-tl" x="0" y="33" width="100" height="100" rx="10"/><path class="lm-tr" d="M138 0 L207 0 Q216 0 216 9 L216 111 L194 133 L125 133 Q116 133 116 124 L116 22 Z"/><rect class="lm-bl" x="0" y="149" width="100" height="100" rx="10"/><rect class="lm-br" x="116" y="149" width="100" height="100" rx="10"/></g></svg>
-        <h3>Заявка отправлена</h3>
-        <p class="lead" style="margin-top:var(--s3)">Мы свяжемся с вами по указанному номеру.</p>
-      </div>
+      <div class="form-success"><h3>Спасибо, ваша заявка отправлена!</h3><p class="lead">С вами свяжутся с нашего рабочего номера <a href="tel:+79860898560">+7 (986) 089-85-60</a>. Пожалуйста, возьмите трубку, когда мы позвоним</p></div>
     </div>
   </section>
 </main>
@@ -385,49 +244,33 @@
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="logo" href="./" aria-label="СтройАутсорс">
-          <svg viewBox="0 0 216 249" width="30" height="35" aria-hidden="true"><g fill="#B6FF00"><rect x="0" y="33" width="100" height="100" rx="10"/><path d="M138 0 L207 0 Q216 0 216 9 L216 111 L194 133 L125 133 Q116 133 116 124 L116 22 Z"/><rect x="0" y="149" width="100" height="100" rx="10"/><rect x="116" y="149" width="100" height="100" rx="10"/></g></svg>
-          <span class="logo__name">СтройАутсорс</span>
-        </a>
-        <p>Разнорабочие для строек и частных подсобных работ в Москве и Московской области.</p>
-      </div>
-      <div>
-        <h4>Услуги</h4>
-        <ul>
-          <li><a href="raznorabochie-na-stroyku/">Рабочие на стройку</a></li>
-          <li><a href="dlya-chastnyh-lic/">Для частных лиц</a></li>
-          <li><a href="uborka-snega/">Уборка снега</a></li>
-          <li><a href="ceny/">Цены и расчёт</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Компания</h4>
-        <ul>
-          <li><a href="kak-rabotaem/">Как мы работаем</a></li>
-          <li><a href="srochno/">Срочно нужны рабочие</a></li>
-          <li><a href="kontakty/">Контакты</a></li>
-          <li><a href="politika-personalnyh-dannyh/">Политика персональных данных</a></li>
-          <li><a href="soglasie-klienta/">Согласие клиента</a></li>
-          <li><a href="soglasie-soiskatelya/">Согласие соискателя</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Контакты</h4>
-        <div class="footer-contacts">
-          <a href="tel:+79860898560">+7 (986) 089-85-60</a>
-          <a href="mailto:info@stroyautsors.ru">info@stroyautsors.ru</a>
-          <span>Москва и Московская область</span>
-          <div class="messenger-links messenger-links--footer" data-messenger-links hidden></div>
-        </div>
-      </div>
+      <div class="footer-brand"><a class="logo" href="./" aria-label="СтройАутсорс"><svg viewBox="0 0 216 249" width="30" height="35" aria-hidden="true"><g fill="#B6FF00"><rect x="0" y="33" width="100" height="100" rx="10"/><path d="M138 0 L207 0 Q216 0 216 9 L216 111 L194 133 L125 133 Q116 133 116 124 L116 22 Z"/><rect x="0" y="149" width="100" height="100" rx="10"/><rect x="116" y="149" width="100" height="100" rx="10"/></g></svg><span class="logo__name">СтройАутсорс</span></a><p>рабочие на стройку, склад и производство</p></div>
+      <div><h4>Услуги</h4><ul><li><a href="raznorabochie-na-stroyku/">Разнорабочие</a></li><li><a href="kak-rabotaem/">Аутсорсинг</a></li><li><a href="raznorabochie-na-stroyku/">Грузчики</a></li><li><a href="uborka-snega/">Уборка снега</a></li></ul></div>
+      <div><h4>Компания</h4><ul><li><a href="ceny/">Цены</a></li><li><a href="#about">О компании</a></li><li><a href="kontakty/">Контакты</a></li><li><a href="kak-rabotaem/#partneram">Партнёрам</a></li><li><a href="soglasie-soiskatelya/">Ищу работу</a></li></ul></div>
+      <div><h4>Контакты</h4><div class="footer-contacts"><a href="tel:+79860898560">+7 (986) 089-85-60</a><a href="mailto:info@stroyautsors.ru">info@stroyautsors.ru</a><span>Москва и Московская область</span><span>07:00–23:00 МСК, ежедневно</span><button class="text-button" type="button" data-write>Написать</button></div></div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 ООО «ММ +» · Бренд «СтройАутсорс» · ИНН 9715531327 · ОГРН 1267700261498</span>
-      <span class="reqs">127410, г. Москва, Алтуфьевское шоссе, д. 79А, стр. 3, помещ. 9/1/4</span>
-    </div>
+    <div class="footer-bottom"><span>© СтройАутсорс, 2026</span><a href="politika-personalnyh-dannyh/">Политика обработки персональных данных</a><a href="soglasie-klienta/">Согласие на обработку ПД</a><span class="reqs">ООО «ММ +» · ИНН 9715531327 · ОГРН 1267700261498</span></div>
   </div>
 </footer>
+
+<div class="mobilebar" aria-label="Быстрые действия">
+  <a class="btn btn--primary" href="tel:+79860898560">Позвонить</a>
+  <button class="btn btn--outline-light" type="button" data-write>Написать</button>
+  <a class="btn btn--outline-light" href="#zayavka">Оставить заявку</a>
+</div>
+
+<dialog class="messenger-dialog" id="messengerDialog" aria-labelledby="messengerTitle">
+  <button class="dialog-close" type="button" data-dialog-close aria-label="Закрыть">×</button>
+  <h2 id="messengerTitle">Написать менеджеру</h2>
+  <p class="lead">Выберите удобный способ связи</p>
+  <div class="messenger-dialog__grid">
+    <a class="messenger-option" href="https://wa.me/79860898560" target="_blank" rel="noopener">WhatsApp →</a>
+    <a class="messenger-option" href="https://t.me/+79860898560" target="_blank" rel="noopener">Telegram →</a>
+    <button class="messenger-option" type="button" data-copy-phone>MAX: скопировать номер</button>
+  </div>
+  <p class="small" id="copyStatus" hidden></p>
+  <div class="home-actions"><a class="btn btn--navy" href="tel:+79860898560">Позвонить</a><a class="btn btn--outline-dark" href="#zayavka">Оставить заявку</a></div>
+</dialog>
 
 <script src="assets/js/main.js" defer></script>
 </body>

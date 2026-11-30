@@ -3,9 +3,35 @@
   'use strict';
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  var SA_MESSENGERS = { telegram: '', whatsapp: '', max: '' };
+  var SA_MESSENGERS = { telegram: 'https://t.me/+79860898560', whatsapp: 'https://wa.me/79860898560', max: '' };
   var MSG_LABELS = { telegram: 'Telegram', whatsapp: 'WhatsApp', max: 'MAX' };
   var MSG_ICONS = { telegram: 'TG', whatsapp: 'WA', max: 'MAX' };
+
+  var messengerDialog = document.getElementById('messengerDialog');
+  var lastMessengerOpener = null;
+  document.querySelectorAll('[data-write]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      lastMessengerOpener = btn;
+      if (messengerDialog && typeof messengerDialog.showModal === 'function') messengerDialog.showModal();
+      else window.location.href = SA_MESSENGERS.whatsapp;
+    });
+  });
+  document.querySelectorAll('[data-dialog-close]').forEach(function (btn) {
+    btn.addEventListener('click', function () { btn.closest('dialog').close(); });
+  });
+  if (messengerDialog) {
+    messengerDialog.addEventListener('close', function () { if (lastMessengerOpener) lastMessengerOpener.focus(); });
+    messengerDialog.addEventListener('click', function (e) { if (e.target === messengerDialog) messengerDialog.close(); });
+  }
+  var copyPhone = document.querySelector('[data-copy-phone]');
+  if (copyPhone) {
+    copyPhone.addEventListener('click', function () {
+      var status = document.getElementById('copyStatus');
+      var done = function (text) { if (status) { status.textContent = text; status.hidden = false; } };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('+79860898560').then(function () { done('Номер для MAX скопирован: +7 (986) 089-85-60'); }).catch(function () { done('Найдите нас в MAX по номеру +7 (986) 089-85-60'); });
+      else done('Найдите нас в MAX по номеру +7 (986) 089-85-60');
+    });
+  }
   document.querySelectorAll('[data-messenger-links]').forEach(function (box) {
     var html = Object.keys(SA_MESSENGERS).filter(function (k) { return SA_MESSENGERS[k]; }).map(function (k) {
       return '<a class="messenger-link messenger-link--' + k + '" href="' + SA_MESSENGERS[k] + '" target="_blank" rel="noopener"><span aria-hidden="true">' + MSG_ICONS[k] + '</span><span>' + MSG_LABELS[k] + '</span></a>';
@@ -163,7 +189,7 @@
     } else {
       var m = document.createElement('div');
       m.className = 'form-msg form-msg--ok';
-      m.textContent = 'Заявка отправлена. Мы свяжемся с вами по указанному номеру.';
+      m.innerHTML = 'Спасибо, ваша заявка отправлена! С вами свяжутся с нашего рабочего номера <a href="tel:+79860898560">+7 (986) 089-85-60</a>. Пожалуйста, возьмите трубку, когда мы позвоним';
       form.parentElement.appendChild(m);
     }
     var hidden = form.querySelector('input[type="hidden"][name="form_type"]');
