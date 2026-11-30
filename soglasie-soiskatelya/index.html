@@ -21,12 +21,12 @@
       <span class="logo__name">СтройАутсорс<small>РАЗНОРАБОЧИЕ · МОСКВА И МО</small></span>
     </a>
     <nav class="main-nav" id="siteNav" aria-label="Основная навигация">
-      <a href="../raznorabochie-na-stroyku/">На стройку</a>
-      <a href="../dlya-chastnyh-lic/">Частным лицам</a>
-      <a href="../srochno/">Срочно</a>
-      <a href="../kak-rabotaem/">Как работаем</a>
+      <a href="../raznorabochie-na-stroyku/">Разнорабочие</a>
+      <a href="../autsorsing/">Аутсорсинг</a>
       <a href="../ceny/">Цены</a>
+      <a href="../o-kompanii/">О компании</a>
       <a href="../kontakty/">Контакты</a>
+      <a href="../rabota/">Ищу работу</a>
     </nav>
     <a class="header-phone" href="tel:+79860898560">+7 (986) 089-85-60</a>
     <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -103,6 +103,26 @@
     </div>
   </div>
 </footer>
+
+<div class="mobilebar" aria-label="Быстрые действия">
+  <a class="btn btn--primary" href="tel:+79860898560">Позвонить</a>
+  <button class="btn btn--outline-light" type="button" data-write>Написать</button>
+  <a class="btn btn--outline-light" href="../kontakty/#zayavka">Оставить заявку</a>
+</div>
+
+<dialog class="messenger-dialog" id="messengerDialog" aria-labelledby="messengerTitle">
+  <button class="dialog-close" type="button" data-dialog-close aria-label="Закрыть">×</button>
+  <h2 id="messengerTitle">Написать менеджеру</h2>
+  <p class="lead">Выберите удобный способ связи</p>
+  <div class="messenger-dialog__grid">
+    <a class="messenger-option" href="https://wa.me/79860898560" target="_blank" rel="noopener">WhatsApp →</a>
+    <a class="messenger-option" href="https://t.me/+79860898560" target="_blank" rel="noopener">Telegram →</a>
+    <button class="messenger-option" type="button" data-copy-phone>MAX: скопировать номер</button>
+  </div>
+  <p class="small" id="copyStatus" hidden></p>
+  <div class="home-actions"><a class="btn btn--navy" href="tel:+79860898560">Позвонить</a><a class="btn btn--outline-dark" href="../kontakty/#zayavka">Оставить заявку</a></div>
+</dialog>
+
 <script src="../assets/js/main.js" defer></script>
 </body>
 </html>

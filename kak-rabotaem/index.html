@@ -21,12 +21,12 @@
       <span class="logo__name">СтройАутсорс<small>РАЗНОРАБОЧИЕ · МОСКВА И МО</small></span>
     </a>
     <nav class="main-nav" id="siteNav" aria-label="Основная навигация">
-      <a href="../raznorabochie-na-stroyku/">На стройку</a>
-      <a href="../dlya-chastnyh-lic/">Частным лицам</a>
-      <a href="../srochno/">Срочно</a>
-      <a href="../kak-rabotaem/">Как работаем</a>
+      <a href="../raznorabochie-na-stroyku/">Разнорабочие</a>
+      <a href="../autsorsing/">Аутсорсинг</a>
       <a href="../ceny/">Цены</a>
+      <a href="../o-kompanii/">О компании</a>
       <a href="../kontakty/">Контакты</a>
+      <a href="../rabota/">Ищу работу</a>
     </nav>
     <a class="header-phone" href="tel:+79860898560">+7 (986) 089-85-60</a>
     <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -110,6 +110,10 @@
         <input type="hidden" name="form_type" value="process">
         <div class="hp-field" aria-hidden="true"><label>Не заполняйте<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
         <div class="field">
+          <label for="process-name">Ваше имя</label>
+          <input id="process-name" name="name" autocomplete="name" placeholder="Ваше имя">
+        </div>
+        <div class="field">
           <label for="process-phone">Телефон <span class="req">*</span></label>
           <input id="process-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required autocomplete="tel">
           <span class="error-msg">Введите российский номер телефона</span>
@@ -121,10 +125,7 @@
         <button class="btn btn--primary btn--lg btn--block" type="submit" style="margin-top:var(--s5)">Перезвоните мне</button>
         <div class="form-msg form-msg--err" role="alert"></div>
       </form>
-    <div class="form-success" style="max-width:640px;margin:var(--s5) auto 0">
-      <svg class="sig" viewBox="0 0 216 249" width="72" height="84" aria-hidden="true"><g fill="#B6FF00"><rect class="lm-tl" x="0" y="33" width="100" height="100" rx="10"/><path class="lm-tr" d="M138 0 L207 0 Q216 0 216 9 L216 111 L194 133 L125 133 Q116 133 116 124 L116 22 Z"/><rect class="lm-bl" x="0" y="149" width="100" height="100" rx="10"/><rect class="lm-br" x="116" y="149" width="100" height="100" rx="10"/></g></svg>
-      <h3>Заявка отправлена</h3>
-      <p class="lead" style="margin-top:var(--s3)">Мы свяжемся с вами по указанному номеру.</p>
+    <div class="form-success" style="max-width:640px;margin:var(--s5) auto 0"><h3>Спасибо, ваша заявка отправлена!</h3><p class="lead" style="margin-top:var(--s3)">С вами свяжутся с нашего рабочего номера <a href="tel:+79860898560" style="color:var(--lime-500);font-weight:700">+7 (986) 089-85-60</a>. Пожалуйста, возьмите трубку, когда мы позвоним</p>
     </div>
   </div>
 </section>
@@ -175,6 +176,26 @@
     </div>
   </div>
 </footer>
+
+<div class="mobilebar" aria-label="Быстрые действия">
+  <a class="btn btn--primary" href="tel:+79860898560">Позвонить</a>
+  <button class="btn btn--outline-light" type="button" data-write>Написать</button>
+  <a class="btn btn--outline-light" href="#zayavka">Оставить заявку</a>
+</div>
+
+<dialog class="messenger-dialog" id="messengerDialog" aria-labelledby="messengerTitle">
+  <button class="dialog-close" type="button" data-dialog-close aria-label="Закрыть">×</button>
+  <h2 id="messengerTitle">Написать менеджеру</h2>
+  <p class="lead">Выберите удобный способ связи</p>
+  <div class="messenger-dialog__grid">
+    <a class="messenger-option" href="https://wa.me/79860898560" target="_blank" rel="noopener">WhatsApp →</a>
+    <a class="messenger-option" href="https://t.me/+79860898560" target="_blank" rel="noopener">Telegram →</a>
+    <button class="messenger-option" type="button" data-copy-phone>MAX: скопировать номер</button>
+  </div>
+  <p class="small" id="copyStatus" hidden></p>
+  <div class="home-actions"><a class="btn btn--navy" href="tel:+79860898560">Позвонить</a><a class="btn btn--outline-dark" href="#zayavka">Оставить заявку</a></div>
+</dialog>
+
 <script src="../assets/js/main.js" defer></script>
 </body>
 </html>

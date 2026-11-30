@@ -14,9 +14,12 @@ const FROM_EMAIL = 'noreply@stroyautsors.ru'; // доменная почта Я�
 const CONSENT_VERSION = '2026-11-19';
 const LOG_DIR   = __DIR__ . '/data';
 
-function respond(bool $ok, ?string $error = null): void {
+function respond(bool $ok, ?string $error = null, ?string $leadId = null): void {
     http_response_code($ok ? 200 : 400);
-    echo json_encode(['ok' => $ok, 'error' => $error], JSON_UNESCAPED_UNICODE);
+    $out = ['ok' => $ok];
+    if ($error !== null) $out['error'] = $error;
+    if ($leadId !== null) $out['lead_id'] = $leadId;
+    echo json_encode($out, JSON_UNESCAPED_UNICODE);
     exit;
 }
 
@@ -57,7 +60,7 @@ if (empty($data['consent'])) {
 }
 
 // Поля формы (белый список)
-$allowed = ['form_type','customer_type','task','workers','when','name','address','comment','page','consent_version','ts','phone_norm'];
+$allowed = ['form_type','customer_type','task','workers','when','name','address','comment','page','consent_version','ts','phone_norm','context','request_id','utm'];
 $fields = [];
 foreach ($allowed as $k) {
     if (isset($data[$k]) && is_scalar($data[$k])) {
@@ -101,6 +104,7 @@ foreach ($labels as $k => $label) {
     }
 }
 $body .= "\nID заявки: {$id}\nВремя: " . date('d.m.Y H:i') . " МСК\nIP: {$ip}\n";
+if (!empty($fields['request_id'])) { $body .= "Request ID: {$fields['request_id']}\n"; }
 $body .= "Согласие: отмечено (версия " . CONSENT_VERSION . ")\n";
 
 $subject = '=?UTF-8?B?' . base64_encode('Заявка с сайта: ' . ($fields['phone'])) . '?=';
@@ -116,4 +120,4 @@ $headers = implode("\r\n", [
 $sent = @mail(TO_EMAIL, $subject, $body, $headers);
 
 // Если почта не ушла — заявка всё равно сохранена в журнале; сообщаем об ошибке
-respond((bool)$sent, $sent ? null : 'mail');
+respond((bool)$sent, $sent ? null : 'mail', $sent ? $id : null);
