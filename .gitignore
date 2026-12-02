@@ -1,4 +1,5 @@
 .devin/
+tilda-export/
 build.py
 site/
 site_src/

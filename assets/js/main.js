@@ -216,4 +216,55 @@
     var p = href.replace(/\/+$/, '') || '/';
     if (p === path || (p !== '/' && path.indexOf(p + '/') === 0)) a.setAttribute('aria-current', 'page');
   });
+
+  /* ---- Mobile viewport: высота шапки/панели, клавиатура iOS ---- */
+  function installStroyViewport() {
+    var root = document.documentElement;
+    var header = document.querySelector('header');
+    var bar = document.querySelector('.mobilebar');
+    var viewport = window.visualViewport;
+    var mobile = window.matchMedia('(max-width: 760px)');
+    var frame = 0;
+    var restHeight = viewport ? viewport.height : window.innerHeight;
+    function update() {
+      frame = 0;
+      if (header) root.style.setProperty('--sa-header-height', Math.ceil(header.getBoundingClientRect().height) + 'px');
+      if (bar) root.style.setProperty('--sa-bar-height', Math.ceil(bar.getBoundingClientRect().height) + 'px');
+      var active = document.activeElement;
+      var editing = active && active.matches('input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]),textarea,[contenteditable="true"]');
+      var current = viewport ? viewport.height : window.innerHeight;
+      if (!editing) restHeight = current;
+      var keyboardOpen = mobile.matches && editing && restHeight - current > 110 && (!viewport || Math.abs(viewport.scale - 1) < .05);
+      root.classList.toggle('sa-keyboard-open', Boolean(keyboardOpen));
+    }
+    function schedule() { if (!frame) frame = requestAnimationFrame(update); }
+    var observer = typeof ResizeObserver === 'function' ? new ResizeObserver(schedule) : null;
+    if (header && observer) observer.observe(header);
+    if (bar && observer) observer.observe(bar);
+    window.addEventListener('resize', schedule);
+    if (viewport) viewport.addEventListener('resize', schedule);
+    document.addEventListener('focusin', schedule);
+    document.addEventListener('focusout', schedule);
+    if (mobile.addEventListener) mobile.addEventListener('change', schedule);
+    update();
+  }
+  installStroyViewport();
+
+  /* ---- Уведомление о сборе файлов cookie ---- */
+  try {
+    if (!localStorage.getItem('sa_cookie_ok')) {
+      var banner = document.createElement('div');
+      banner.className = 'cookie-banner';
+      banner.setAttribute('role', 'dialog');
+      banner.setAttribute('aria-label', 'Уведомление о cookie');
+      banner.innerHTML = '<p>Мы используем файлы cookie для корректной работы сайта и аналитики. Продолжая пользоваться сайтом, вы соглашаетесь с <a href="/politika-personalnyh-dannyh/" target="_blank" rel="noopener">политикой обработки персональных данных</a>.</p><button class="btn btn--primary" type="button">Принять</button>';
+      banner.querySelector('button').addEventListener('click', function () {
+        localStorage.setItem('sa_cookie_ok', '1');
+        banner.classList.remove('is-visible');
+        banner.remove();
+      });
+      document.body.appendChild(banner);
+      requestAnimationFrame(function () { banner.classList.add('is-visible'); });
+    }
+  } catch (e) { /* localStorage недоступен — баннер не показываем */ }
 })();
