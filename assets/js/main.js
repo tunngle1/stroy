@@ -178,6 +178,11 @@
     });
   });
 
+  /* Телефон страницы: берём из первой tel-ссылки (на «Ищу работу» — номер рекрутера) */
+  var pageTel = document.querySelector('a[href^="tel:"]');
+  var pagePhoneHref = pageTel ? pageTel.getAttribute('href') : 'tel:+79860898560';
+  var pagePhoneText = pageTel ? pageTel.textContent.trim() : '+7 (986) 089-85-60';
+
   function showSuccess(form) {
     form.style.display = 'none';
     var succ = form.parentElement.querySelector('.form-success') || form.querySelector('.form-success');
@@ -189,7 +194,7 @@
     } else {
       var m = document.createElement('div');
       m.className = 'form-msg form-msg--ok';
-      m.innerHTML = 'Спасибо, ваша заявка отправлена! С вами свяжутся с нашего рабочего номера <a href="tel:+79860898560">+7 (986) 089-85-60</a>. Пожалуйста, возьмите трубку, когда мы позвоним';
+      m.innerHTML = 'Спасибо, ваша заявка отправлена! С вами свяжутся с нашего рабочего номера <a href="' + pagePhoneHref + '">' + pagePhoneText + '</a>. Пожалуйста, возьмите трубку, когда мы позвоним';
       form.parentElement.appendChild(m);
     }
     var hidden = form.querySelector('input[type="hidden"][name="form_type"]');
@@ -203,7 +208,7 @@
     if (btn) btn.disabled = false;
     var m = form.querySelector('.form-msg--err');
     if (m) {
-      m.textContent = (msg || 'Не удалось отправить заявку. Позвоните нам: +7 (986) 089-85-60') + ' или напишите на info@stroyautsors.ru.';
+      m.textContent = (msg || 'Не удалось отправить заявку. Позвоните нам: ' + pagePhoneText) + ' или напишите на info@stroyautsors.ru.';
       m.style.display = 'block';
     }
   }
